@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 241 — palco de live com botão ao vivo">
+<rect width="192" height="192" rx="28" fill="#0b0507"/>
+<rect x="22" y="34" width="148" height="96" rx="16" fill="#1b070e" stroke="#ff3355" stroke-width="4"/>
+<circle cx="96" cy="82" r="26" fill="none" stroke="#ff7a59" stroke-width="5"/>
+<polygon points="88,68 112,82 88,96" fill="#ffffff"/>
+<rect x="52" y="144" width="88" height="30" rx="15" fill="#ff2244"/>
+<circle cx="72" cy="159" r="6" fill="#ffffff"/>
+<text x="86" y="166" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">LIVE</text>
+</svg>
