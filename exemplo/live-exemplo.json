@@ -1,0 +1,19 @@
+{
+  "titulo": "Oficina aberta de desenho",
+  "duracao_min": 45,
+  "blocos": [
+    {"nome": "Boas-vindas", "tipo": "abertura", "minutos": 5},
+    {"nome": "Técnica do dia", "tipo": "conteudo", "minutos": 20},
+    {"nome": "Perguntas e desenhos da comunidade", "tipo": "perguntas", "minutos": 15},
+    {"nome": "Encerramento", "tipo": "encerramento", "minutos": 5}
+  ],
+  "perguntas": [
+    {"autor": "gabi", "texto": "Qual papel você recomenda?", "tema": "materiais", "votos": 12},
+    {"autor": "leo", "texto": "Como treinar sombra?", "tema": "tecnica", "votos": 20}
+  ],
+  "regras": {"palavras_bloqueadas": ["golpe"], "modo_lento_seg": 3},
+  "chat": [
+    {"autor": "gabi", "texto": "Cheguei!"},
+    {"autor": "anon", "texto": "isso é golpe, clica www.exemplo.invalid"}
+  ]
+}
